@@ -11,10 +11,14 @@
    "price": 180,
    "discount": 20,
    "desc": "ورد طبيعي مع شوكولاتة فاخرة",
-   "image": "",
+   "image": "images/1798156835908-0.jpg",
    "cats": [
     "ورد",
     "شوكليت"
+   ],
+   "sold": false,
+   "images": [
+    "images/1798156835908-0.jpg"
    ]
   },
   {
